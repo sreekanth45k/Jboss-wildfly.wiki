@@ -7,8 +7,17 @@ Welcome to the Jboss-wildfly wiki!
 #### 📁 Step 1: Download WildFly
 
 ```bash
+sudo su -
+To Install Java 11 or latest version (Amazon Corretto) on Your Amazon EC2 Linux Instance
+Step 1: Check if Java is Already Installed
+java -version
+if not installed 
+sudo yum install -y java
+java -version
+
+
 cd /opt
-sudo curl -O https://github.com/wildfly/wildfly/releases/download/30.0.1.Final/wildfly-30.0.1.Final.tar.gz
+wget https://github.com/wildfly/wildfly/releases/download/30.0.1.Final/wildfly-30.0.1.Final.tar.gz
 ```
 
 ---
@@ -18,6 +27,7 @@ sudo curl -O https://github.com/wildfly/wildfly/releases/download/30.0.1.Final/w
 ```bash
 sudo tar -xvzf wildfly-30.0.1.Final.tar.gz
 sudo mv wildfly-30.0.1.Final wildfly
+sudo rm -rf wildfly-30.0.1.Final
 ```
 
 ---
@@ -72,7 +82,7 @@ Save and exit the editor.
 
 ```bash
 cd /opt/wildfly/bin
-./standalone.sh -b=0.0.0.0
+./standalone.sh 
 ```
 
 > Keep this terminal open, or use `nohup` to run in background.
