@@ -3,6 +3,18 @@ Welcome to the Jboss-wildfly wiki!
 <em>https://www.wildfly.org/downloads/</em>
 
 ---
+#### Prerequisites
+Amazon EC2 Linux instance is running
+
+Security group open for:
+
+SSH (port 22)
+
+HTTP (port 8080) – for WildFly web interface
+
+Admin console (port 9990) – optional, restrict to your IP for security
+
+Java installed – WildFly requires JDK 11+ or latest version
 
 #### 📁 Step 1: Download WildFly
 
