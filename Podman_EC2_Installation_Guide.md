@@ -6,7 +6,7 @@ Podman is not in the default Amazon Linux 2 repositories.
 
 ---
 
-Check OS Version
+### Check OS Version
 
 cat /etc/os-release
 Look for NAME="Amazon Linux" VERSION="2" or VERSION="2023".
@@ -18,7 +18,7 @@ Amazon Linux 2023: Fedora-based, uses dnf (e.g., sudo dnf install podman).
 
 
 
-if you see installation process on somewhere 
+### if you see installation process on somewhere 
 THis epel doesn't work. because Podman is pre-packaged – No need for EPEL.Uses dnf instead of yum (like Fedora/RHEL 9).
 [ sudo amazon-linux-extras enable epel
 sudo yum install -y epel-release ]
