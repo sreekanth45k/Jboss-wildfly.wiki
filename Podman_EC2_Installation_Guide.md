@@ -27,7 +27,10 @@ This unpacks the binaries into a directory named `podman-linux-amd64`.
 #### 📁 Step 3: Install Binaries
 
 ```bash
-sudo cp -r podman-linux-amd64/usr podman-linux-amd64/etc /
+sudo mv podman-linux-amd64 podman
+sudo rm -rf podman-linux-amd64
+ls
+podman
 ```
 
 This copies Podman binaries to `/usr` and configuration files to `/etc`.
