@@ -3,7 +3,6 @@ Podman is not in the default Amazon Linux 2 repositories.
 
 
 <em>The following steps apply to both Amazon Linux 2 and Amazon Linux 2023, as the static binaries are distribution-agnostic.</em>
-
 ---
 
 ### Check OS Version
@@ -13,39 +12,23 @@ Look for NAME="Amazon Linux" VERSION="2" or VERSION="2023".
 
 Amazon Linux Context:
 Amazon Linux 2: RHEL-based, uses yum (e.g., sudo yum install podman).
-
 Amazon Linux 2023: Fedora-based, uses dnf (e.g., sudo dnf install podman).
 
-
+---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### If you see this installation process on somewhere! follow these steps
 THis epel doesn't work. because Podman is pre-packaged – No need for EPEL.Uses dnf instead of yum (like Fedora/RHEL 9).
 [ sudo amazon-linux-extras enable epel
 sudo yum install -y epel-release ]
 
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
 Alternative: Install Podman Static Binaries (if Repos Fail)
+---
 
-#### 📦 Step 1: Download Podman Static Binaries
+#### 📦 Step 3: Download Podman Static Binaries, Extract Binaries
 
-```bash
 curl -fsSL -o podman-linux-amd64.tar.gz https://github.com/mgoltzsche/podman-static/releases/latest/download/podman-linux-amd64.tar.gz
-```
-
-This downloads the latest Podman static binary tarball for AMD64 architecture (common for EC2 instances).
-
----
-
-#### 📂 Step 2: Extract the Tarball
-
-tar -xzf podman-linux-amd64.tar.gz
-```
-
-This unpacks the binaries into a directory named `podman-linux-amd64`.
-
----
-
-#### 📁 Step 3: Install Binaries
-
 ls
 podman-linux-amd64 | podman-linux-amd64.tar.gz
 sudo mv podman-linux-amd64 podman
