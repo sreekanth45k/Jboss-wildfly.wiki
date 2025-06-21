@@ -1,5 +1,9 @@
 ### 🐳 Install Podman Static Binaries on Amazon Linux 2 and Amazon Linux 2023
 
+1. Check Your Amazon Linux Version
+First, verify which version of Amazon Linux you're running:
+cat /etc/os-release
+
 <em>The following steps apply to both Amazon Linux 2 and Amazon Linux 2023, as the static binaries are distribution-agnostic.</em>
 
 ---
@@ -16,7 +20,6 @@ This downloads the latest Podman static binary tarball for AMD64 architecture (c
 
 #### 📂 Step 2: Extract the Tarball
 
-```bash
 tar -xzf podman-linux-amd64.tar.gz
 ```
 
@@ -26,20 +29,21 @@ This unpacks the binaries into a directory named `podman-linux-amd64`.
 
 #### 📁 Step 3: Install Binaries
 
-```bash
+ls
+podman-linux-amd64 | podman-linux-amd64.tar.gz
 sudo mv podman-linux-amd64 podman
+🧹Clean Up Installation Files. This removes temporary files to free up disk space.
 sudo rm -rf podman-linux-amd64
 ls
 podman
 ```
 
-This copies Podman binaries to `/usr` and configuration files to `/etc`.
+This podman-linux-amd64 moved to podman 
 
 ---
 
 #### ✅ Step 4: Verify Installation
 
-```bash
 podman --version
 ```
 
@@ -53,33 +57,61 @@ podman version 5.3.0
 
 #### 🚀 Step 5: Test Podman Functionality
 
-```bash
 podman run --rm docker.io/library/hello-world
 ```
 
 This pulls and runs a test container to confirm Podman is working.
-
 ---
 
-#### 🧹 Step 6: Clean Up Installation Files
+### 📌 Note on DNF/YUM Differences
 
-```bash
-rm -rf podman-linux-amd64 podman-linux-amd64.tar.gz
-```
+Check Your Amazon Linux Version
+First, verify which version of Amazon Linux you're running:
+cat /etc/os-release
 
-This removes temporary files to free up disk space.
+If it says Amazon Linux 2023, follow the steps below.
 
----
+If it says Amazon Linux 2, see the alternative instructions.
 
-### ❌ Uninstallation (Optional)
+🐳 To Install Podman on Your Amazon EC2 Linux Instance
+<em>https://podman.io/getting-started/installation</em>
 
-To remove Podman static binaries:
+✅ Prerequisites
+Amazon EC2 instance running Amazon Linux 2
 
-```bash
-sudo rm -rf /etc/containers/* /usr/lib/systemd/system/podman* /usr/lib/systemd/user/podman* /usr/local/bin/{crun,fuse-overlayfs,fusermount3,pasta,pasta.avx2,podman,runc}
-```
+Ports opened if required (for containerized apps)
 
----
+SSH access to the instance
+
+🔍 Step 1: Update Your System
+bash
+Copy
+Edit
+sudo yum update -y
+📦 Step 2: Enable EPEL Repository
+bash
+Copy
+Edit
+sudo amazon-linux-extras enable epel
+sudo yum clean metadata
+sudo yum install -y epel-release
+🧰 Step 3: Install Podman
+bash
+Copy
+Edit
+sudo yum install -y podman
+✅ Step 4: Verify Podman Installation
+bash
+Copy
+Edit
+podman --version
+Expected output (example):
+
+nginx
+Copy
+Edit
+podman version 4.x.x
+
 
 ### 📌 Note on DNF/YUM Differences
 
