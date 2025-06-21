@@ -18,7 +18,7 @@ Amazon Linux 2023: Fedora-based, uses dnf (e.g., sudo dnf install podman).
 
 
 
-### if you see installation process on somewhere 
+### If you see installation process on somewhere 
 THis epel doesn't work. because Podman is pre-packaged – No need for EPEL.Uses dnf instead of yum (like Fedora/RHEL 9).
 [ sudo amazon-linux-extras enable epel
 sudo yum install -y epel-release ]
