@@ -36,8 +36,6 @@ podman
 podman --version
 ```
 
-Expected output:
-
 ```
 podman version 5.3.0
 ```
