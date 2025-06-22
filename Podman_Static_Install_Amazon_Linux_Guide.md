@@ -1,7 +1,6 @@
 ### 🐳 Install Podman Static Binaries on Amazon Linux 2 and Amazon Linux 2023
-First, verify which version of Amazon Linux you're running:
 
-bash
+### First, verify which version of Amazon Linux you're running:
 cat /etc/os-release
 
 <em>The following steps apply to both Amazon Linux 2 and Amazon Linux 2023, as the static binaries are distribution-agnostic.</em>
