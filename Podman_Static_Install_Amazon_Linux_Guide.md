@@ -14,7 +14,7 @@ curl -fsSL -o podman-linux-amd64.tar.gz https://github.com/mgoltzsche/podman-sta
 ---
 
 #### 📂 Step 2: Extract the Tar.gz
-
+```
 tar -xzvf podman-linux-amd64.tar.gz
 ls
 podman-linux-amd64 | podman-linux-amd64.tar.gz
