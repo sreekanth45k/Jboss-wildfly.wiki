@@ -34,12 +34,10 @@ podman
 
 ```
 podman --version
-podman version 5.3.0
 ```
 
-```
 #### 🚀 Step 5: Test Podman Functionality
-
+```
 podman run --rm docker.io/library/hello-world
 ```
 
