@@ -16,27 +16,9 @@ This downloads the latest Podman static binary tarball for AMD64 architecture (c
 
 ---
 
-#### 📂 Step 2: Extract the Tarball
+#### 📂 Step 2: Extract the Tar.gz
 
-tar -xzf podman-linux-amd64.tar.gz
-ls
-podman-linux-amd64 | podman-linux-amd64.tar.gz
-
-sudo mv podman-linux-amd64 podman
-ls
-podman-linux-amd64.tar.gz | podman
-
-rm -rf podman-linux-amd64.tar.gz 
-ls
-podman
-```
-
-This unpacks the binaries into a directory named `podman-linux-amd64`.
-
----
-
-#### 📁 Step 3: extract tar.gz
-
+tar -xzvf podman-linux-amd64.tar.gz
 ls
 podman-linux-amd64 | podman-linux-amd64.tar.gz
 
@@ -49,6 +31,7 @@ ls
 podman
 ```
 ---
+
 
 #### ✅ Step 4: Verify Installation
 
