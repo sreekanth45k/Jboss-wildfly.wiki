@@ -13,7 +13,6 @@ curl -fsSL -o podman-linux-amd64.tar.gz https://github.com/mgoltzsche/podman-sta
 ```
 
 This downloads the latest Podman static binary tarball for AMD64 architecture (common for EC2 instances).
-
 ---
 
 #### 📂 Step 2: Extract the Tar.gz
@@ -31,7 +30,6 @@ ls
 podman
 ```
 ---
-
 
 #### ✅ Step 4: Verify Installation
 
