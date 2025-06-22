@@ -9,10 +9,8 @@ cat /etc/os-release
 
 #### 📦 Step 1: Download Podman Static Binaries
 
-### curl -fsSL -o podman-linux-amd64.tar.gz https://github.com/mgoltzsche/podman-static/releases/latest/download/podman-linux-amd64.tar.gz
+curl -fsSL -o podman-linux-amd64.tar.gz https://github.com/mgoltzsche/podman-static/releases/latest/download/podman-linux-amd64.tar.gz
 ```
-
-This downloads the latest Podman static binary tarball for AMD64 architecture (common for EC2 instances).
 ---
 
 #### 📂 Step 2: Extract the Tar.gz
