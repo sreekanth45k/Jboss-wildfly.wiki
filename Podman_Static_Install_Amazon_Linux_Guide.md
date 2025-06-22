@@ -29,14 +29,14 @@ podman
 ```
 ---
 
-#### ✅ Step 4: Verify Installation
+#### ✅ Step 3: Verify Installation
 
 
 ```
 podman --version
 ```
 
-#### 🚀 Step 5: Test Podman Functionality
+#### 🚀 Step 4: Test Podman Functionality
 ```
 podman run --rm docker.io/library/hello-world
 ```
