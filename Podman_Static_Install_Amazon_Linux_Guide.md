@@ -33,9 +33,9 @@ podman
 
 #### ✅ Step 4: Verify Installation
 
-podman --version
+
 ```
-podman version 5.3.0
+podman --version
 ```
 
 ```
